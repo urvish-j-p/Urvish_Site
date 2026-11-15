@@ -22,7 +22,6 @@ import { TbBrandRedux } from "react-icons/tb";
 import { TbBrandNextjs } from "react-icons/tb";
 import { BiLogoPostgresql } from "react-icons/bi";
 
-
 export const NAVIGATION_LINKS = [
   { label: "Intro", href: "#intro" },
   { label: "Skills", href: "#skills" },
@@ -36,7 +35,7 @@ export const HERO = {
   Intro: "I'm",
   greet: "Hello there!",
   description:
-    "Full Stack Developer building scalable web applications with modern technologies.",
+    "Full Stack AI Engineer who ships production apps, from the interface and APIs to the AI that powers them.",
 };
 
 export const SKILLS = [
