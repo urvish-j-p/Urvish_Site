@@ -109,25 +109,17 @@ export const SKILLS = [
 
 export const EXPERIENCES = [
   {
+    title: "Full Stack Engineer",
+    company: "earthRe",
+    duration: "Dec 2026 - Present",
+    description: "",
+  },
+  {
     title: "Full Stack Developer",
     company: "Prepseed",
-    duration: "May 2023 - Present",
+    duration: "May 2024 - Nov 2026",
     description:
-      "𝗟𝗲𝗱 end-to-end development of 𝟱 𝗽𝗿𝗼𝗷𝗲𝗰𝘁𝘀, from requirement gathering and client communication to development and deployment. Engineered a 𝗖𝗜/𝗖𝗗 pipeline that reduced deployment time from 15 minutes to 6 minutes, achieving a 𝟲𝟬% 𝗿𝗲𝗱𝘂𝗰𝘁𝗶𝗼𝗻. Built and deployed scalable full-stack applications on 𝗔𝗪𝗦 infrastructure using 𝗠𝗘𝗥𝗡 and 𝗡𝗲𝘅𝘁.𝗷𝘀. Leveraged 𝗟𝗟𝗠 APIs in production applications to build AI-powered features, bringing modern AI capabilities to full-stack products. Designed and optimized database systems using 𝗠𝗼𝗻𝗴𝗼𝗗𝗕 and 𝗣𝗼𝘀𝘁𝗴𝗿𝗲𝗦𝗤𝗟 for efficient and reliable data management. Integrated 𝗥𝗮𝘇𝗼𝗿𝗽𝗮𝘆 for secure payments and 𝗗𝗲𝗹𝗵𝗶𝘃𝗲𝗿𝘆 APIs for efficient order shipping and tracking. Implemented 𝗥𝗕𝗔𝗖 to ensure secure and controlled permission management.",
-  },
-  {
-    title: "React.js Intern",
-    company: "SoftCoding Solutions",
-    duration: "Jul 2022 - Aug 2022",
-    description:
-      "Developed the frontend of the Student Portal Web App, ensuring a user friendly and responsive interface. Managed global state using 𝗥𝗲𝗱𝘂𝘅 and Redux Thunk, enhancing application performance and maintainability. Utilized 𝗖𝗵𝗮𝗿𝘁.𝗷𝘀 for visualizing student attendance data, providing clear and interactive insights.",
-  },
-  {
-    title: "MERN Stack Intern",
-    company: "NullClass",
-    duration: "Jan 2022 - Feb 2022",
-    description:
-      "Implemented 𝗝𝗪𝗧 based authentication to secure user sessions and protect API endpoints. Ensured the website’s responsiveness across mobile and tablet devices, delivering an optimal user experience across all platforms.",
+      "Led 𝟱 𝗽𝗿𝗼𝗷𝗲𝗰𝘁𝘀 end-to-end, driving the complete lifecycle from requirement analysis and client communication to architecture, implementation and deployment. Engineered a 𝗖𝗜/𝗖𝗗 pipeline that reduced deployment time from 15 minutes to 6 minutes, achieving a 𝟲𝟬% 𝗿𝗲𝗱𝘂𝗰𝘁𝗶𝗼𝗻. Shipped 𝗠𝗘𝗥𝗡 and 𝗡𝗲𝘅𝘁.𝗷𝘀 applications to production and scaled them, owning their architecture and deployment on 𝗔𝗪𝗦. Turned 𝗟𝗟𝗠𝘀 into real product features, bringing modern AI capabilities to production full-stack applications. Integrated 𝗥𝗮𝘇𝗼𝗿𝗽𝗮𝘆 for secure payments and 𝗗𝗲𝗹𝗵𝗶𝘃𝗲𝗿𝘆 APIs for efficient order shipping and tracking. Implemented 𝗥𝗕𝗔𝗖 to ensure secure and controlled permission management.",
   },
 ];
 
